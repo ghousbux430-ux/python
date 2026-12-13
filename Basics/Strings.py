@@ -1,5 +1,7 @@
+# String :-> used to store text data inside the variable
+
 name = input("enter your name : ")
-print(name.upper())
+print(name.upper()) # convert String to uppercase
 print(name)
-print(name.count('a'))
-print(name.lower())
+print(name.count('a')) # count characters in the word
+print(name.lower()) # convert String to lowercase
