@@ -25,3 +25,27 @@
 # nums = range(5)
 # for i in nums:
 #     print(i)
+
+
+# for i in range(1,6):
+#     if(i%2 == 0):
+#         print(i)
+#     else:
+#         continue
+
+
+# PRACTICE
+
+# for i in range(1,21):
+#     if(i%2 != 0):
+#         print(i)
+
+# for i in range(1,11):
+#     print(i,"*",57,"=",i*57)
+
+for i in range(1,51):
+    if(i == 15):
+        continue
+
+    if(i%3 == 0):
+        print(i)
