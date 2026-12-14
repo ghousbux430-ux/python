@@ -43,9 +43,9 @@
 # for i in range(1,11):
 #     print(i,"*",57,"=",i*57)
 
-for i in range(1,51):
-    if(i == 15):
-        continue
+# for i in range(1,51):
+#     if(i == 15):
+#         continue
 
-    if(i%3 == 0):
-        print(i)
+#     if(i%3 == 0):
+#         print(i)
