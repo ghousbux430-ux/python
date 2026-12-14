@@ -8,6 +8,9 @@
 # print(name.find("gh"))
 
 name = "Ghous bux"
-print(name)
-print(name.replace("Ghous","Wahid"))# it replace a part or whole String but does not change the actual String
-print(name)
+# print(name)
+# print(name.replace("Ghous","Wahid"))# it replace a part or whole String but does not change the actual String
+# print(name)
+
+print('u' in name)
+
