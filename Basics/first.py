@@ -79,5 +79,5 @@
 
 age = 10
 
-is_p = "positive number" if age>=0 else "negative"
-print(is_p)
+# is_p = "positive number" if age>=0 else "negative"
+# print(is_p)
