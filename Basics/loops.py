@@ -57,11 +57,29 @@
 
 # Factorial of a number 
 
-number = int((input("enter number : ")))
+# number = int((input("enter number : ")))
 
-fact = 1
+# fact = 1
 
-for i in range(1,number+1):
-    fact*=i
+# for i in range(1,number+1):
+#     fact*=i
 
-print("factorial of the given number is : ",fact)
+# print("factorial of the given number is : ",fact)
+
+c_passward = "mari@123"
+attemps = 0
+
+while attemps<3:
+
+    passward = input("enter the passward : ")
+
+    if passward == c_passward:
+        print("login successful....")
+        break
+    else:
+        print("incorrect passward")
+        attemps+=1
+
+    if(attemps==3):
+        print("account temporary locked")
+        break
