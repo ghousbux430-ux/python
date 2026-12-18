@@ -66,20 +66,30 @@
 
 # print("factorial of the given number is : ",fact)
 
-c_passward = "mari@123"
-attemps = 0
+# c_passward = "mari@123"
+# attemps = 0
 
-while attemps<3:
+# while attemps<3:
 
-    passward = input("enter the passward : ")
+#     passward = input("enter the passward : ")
 
-    if passward == c_passward:
-        print("login successful....")
-        break
-    else:
-        print("incorrect passward")
-        attemps+=1
+#     if passward == c_passward:
+#         print("login successful....")
+#         break
+#     else:
+#         print("incorrect passward")
+#         attemps+=1
 
-    if(attemps==3):
-        print("account temporary locked")
-        break
+#     if(attemps==3):
+#         print("account temporary locked")
+#         break
+
+
+digit = int(input("enter a number : "))
+count = 0
+
+while digit >=1:
+    digit /= 10
+    count +=1
+
+print(count)
