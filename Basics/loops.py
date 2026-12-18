@@ -13,7 +13,25 @@
 
 
 
-fruits = ["Banana","Mango","Apple","Orange","Pineapple","Strawberry"]
+# fruits = ["Banana","Mango","Apple","Orange","Pineapple","Strawberry"]
 
-for f in fruits:
-    print(f)
+# for f in fruits:
+#     print(f)
+
+# for i in range(1,11,1):
+
+#     if i==5:
+#         break # this will terminate the loop
+#     print(i)
+
+# for i in range(1,6):
+#     for j in range(6,11):
+#         print(i,j)
+
+
+#multiplication tables of the numbers from 1 to 3
+# for i in range(1,4):
+#     for j in range(1,11):
+#         print(i,"X",j,"=",i*j)
+
+#     print("---------------------")
