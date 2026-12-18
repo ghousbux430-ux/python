@@ -49,8 +49,19 @@
 #     print()
 
 
-for i in range(1,6):
-    for j in range(1,i+1):
-        print(j,end=" ")
+# for i in range(1,6):
+#     for j in range(1,i+1):
+#         print(j,end=" ")
 
-    print()
+#     print()
+
+# Factorial of a number 
+
+number = int((input("enter number : ")))
+
+fact = 1
+
+for i in range(1,number+1):
+    fact*=i
+
+print("factorial of the given number is : ",fact)
