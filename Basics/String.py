@@ -17,6 +17,18 @@
 
 # String Operator (+)
 
-name1 = "Hello"
-name2 = "World"
-print(name1+" "+name2)
+# name1 = "Hello"
+# name2 = "World"
+# print(name1+" "+name2)
+
+
+# Repetition (*) :-> repeat the String
+
+# name = "Pyhton "
+# print(name * 3)
+
+# in / no in
+
+message = "I love python"
+print("love" in message)
+
