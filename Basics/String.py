@@ -1,0 +1,22 @@
+# Slicing :-> means extracting a small portion of the string
+
+# name = "Pyhton"
+
+# # name[start:end:step] # here end is excluded
+# print(name[0:2])
+
+
+# Reversing :-> 
+
+# syntax : string[::-1]
+
+# name = "Ghous"
+# print(name[::-1])
+
+
+
+# String Operator (+)
+
+name1 = "Hello"
+name2 = "World"
+print(name1+" "+name2)
