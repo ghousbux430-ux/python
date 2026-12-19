@@ -35,8 +35,14 @@
 
 # strip function :-> this remove the space in the string
 
-name = "  I   Ghous bux   "
-print(name.strip())
-print(name.rstrip()) # remove the right spaces
-print(name.lstrip()) # remove the left spaces
+# name = "  I   Ghous bux   "
+# print(name.strip())
+# print(name.rstrip()) # remove the right spaces
+# print(name.lstrip()) # remove the left spaces
 
+
+sentence = "I am Software engineering Student"
+
+words = sentence.split()
+
+print(len(words))
