@@ -41,8 +41,40 @@
 # print(name.lstrip()) # remove the left spaces
 
 
-sentence = "I am Software engineering Student"
+# sentence = "I am Software engineering Student"
 
-words = sentence.split()
+# words = sentence.split()
 
-print(len(words))
+# print(len(words))
+
+# text = input("enter a character : ")
+
+# vovels = "aeiou"
+# count = 0
+
+# for character in text.lower():
+#     if character in vovels:
+#         count+=1
+
+# print("the text having",count,"vovels")
+
+# passward generator
+
+# passward = input("enter your passward : ")
+
+# has_digit = False
+# has_upper = False
+
+# for character in passward:
+#     if character.isdigit():
+#         has_digit = True
+
+#     if character.isupper():
+#         has_upper = True
+
+
+# if len(passward) >=8 and has_digit and has_upper:
+#     print("passward is valid")
+# else:
+#     print("passward is invalid")
+
