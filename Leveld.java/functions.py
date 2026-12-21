@@ -25,11 +25,12 @@
 
 # numbers(10,"Ghous bux",30,40)
 
-def Sum(*numbers):
-    total = 0
-    for numb in numbers:
-        total += numb
+# def Sum(*numbers):
+#     total = 0
+#     for numb in numbers:
+#         total += numb
 
-    return total
+#     return total
 
-print(Sum(100,200))
+# print(Sum(100,200))
+
