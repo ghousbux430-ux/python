@@ -34,10 +34,10 @@
 
 # print(Sum(100,200))
 
-student = {
-    "name" : input("enter your name : "),
-    "age" : int(input("enter your age : ")),
-    "gpa" : float(input("enter your gpa : "))
-}
+# student = {
+#     "name" : input("enter your name : "),
+#     "age" : int(input("enter your age : ")),
+#     "gpa" : float(input("enter your gpa : "))
+# }
 
-print(student)
+# print(student)
