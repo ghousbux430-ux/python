@@ -5,4 +5,9 @@ file.write("hello world, I am learning python for my machine learning\n") # this
 file.write("Ali\n")
 file.write("Ahmed\n")
 file.write("Wahid\n")
+
+file = open("Leveld/data.txt","r")
+
+data = file.read()
+print(data)
 file.close()
