@@ -1,4 +1,4 @@
-
+import os
 # file = open("Leveld/data.txt","w") # this will open the file 
 
 # file.write("hello world, I am learning python for my machine learning\n") # this will write the text into the file
@@ -26,9 +26,15 @@
 # file.write("I am currently studying at MUET jamshoro")
 # file.close()
 
-with open("message.txt","w") as file:
-    file.write("Welcome to python File handling")
+# with open("message.txt","w") as file:
+#     file.write("Welcome to python File handling")
 
-with open("message.txt","r") as file:
-    data = file.read()
-    print(data)
+# with open("message.txt","r") as file:
+#     data = file.read()
+#     print(data)
+
+# if os.path.exists("message.txt"):
+#     print("file exists")
+#     os.remove("message.txt") # this will delete the file whose path is given to remove method
+# else:
+#     print("file does not exists")
