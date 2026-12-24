@@ -1,0 +1,12 @@
+{
+    "name": "Ghous Bux",
+    "age": 20,
+    "gpa": 3.44,
+    "city": "Nawabshah",
+    "Subjects": [
+        "SDA",
+        "DWH",
+        "HCI",
+        "LAAG"
+    ]
+}
