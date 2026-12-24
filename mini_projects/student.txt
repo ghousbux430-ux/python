@@ -1,0 +1,3 @@
+{"s_num": 1, "s_name": "Ghous", "s_contact": "03093223281", "s_roomNo": 4, "M_fee": 13500}
+{"s_num": 2, "s_name": "Wahid", "s_contact": "03273091211", "s_roomNo": 4, "M_fee": 13500}
+{"No": 3, "Name": "Hyder", "Contact": "03033532363", "Room No": 4, "Fee": 13500}

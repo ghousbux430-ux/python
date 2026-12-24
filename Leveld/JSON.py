@@ -26,3 +26,8 @@ student = {
 
 with open("student.json","w") as file:
     json.dump(student,file,indent=4)
+
+with open("student.json","r") as file:
+    data = json.load(file) # load(file) will read the ientire file and assign the text to data variable
+
+print(data)
