@@ -29,12 +29,12 @@ import os
 # with open("message.txt","w") as file:
 #     file.write("Welcome to python File handling")
 
-# with open("message.txt","r") as file:
-#     data = file.read()
-#     print(data)
+with open("message.txt","r") as file:
+    data = file.read()
+    print(data)
 
-# if os.path.exists("message.txt"):
-#     print("file exists")
-#     os.remove("message.txt") # this will delete the file whose path is given to remove method
-# else:
-#     print("file does not exists")
+if os.path.exists("message.txt"):
+    print("file exists")
+    os.remove("message.txt") # this will delete the file whose path is given to remove method
+else:
+    print("file does not exists")
