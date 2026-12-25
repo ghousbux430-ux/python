@@ -1,1 +1,0 @@
-['ID = ', 10, 'Name = ', 'Ghous', 'Room No ', 4, 'Contact No = ', '03093223281', 'Fee = ', 13500]
